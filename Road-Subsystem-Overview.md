@@ -1,0 +1,1 @@
+The Road Subsystem consists of a single class model (class diagram plus written descriptions). It describes the fundamental structure of the roadway: lanes, lane divisions, road segments, road edges, conduits (traffic flow), etc.

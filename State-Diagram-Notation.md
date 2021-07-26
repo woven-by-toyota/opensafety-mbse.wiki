@@ -1,0 +1,1 @@
+Standard UML notation is used to describe our state machine diagrams.

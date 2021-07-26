@@ -1,0 +1,1 @@
+A class collaboration diagram gives us a bird's-eye view of interactions among classes inside Vehicle Guidance domain.

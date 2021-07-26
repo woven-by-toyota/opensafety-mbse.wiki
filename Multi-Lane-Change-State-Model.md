@@ -1,0 +1,1 @@
+The class model defines a Multiple Lane Change as the relationship between a Traveling Ego Vehicle and an destination Driving Lane within the Ego Vehicle's Conduit.

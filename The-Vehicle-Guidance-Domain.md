@@ -1,0 +1,3 @@
+In Executable UML we use the term 'domain' differently than it is in the ADAS world. A domain is defined as a distinct subject matter. Its definition gives us the criteria for deciding which details to put in our models and which details to leave out.
+
+The Vehicle Guidance domain is focused on the driving environment and how the Ego Vehicle is guided and constrained by that environment, hence the name.

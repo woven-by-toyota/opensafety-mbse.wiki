@@ -1,4 +1,4 @@
-Define 'road'. We're all experts in autonomous driving. Surely we all know what a road is, right?
+Define: **road**. We're all experts in autonomous driving. Surely we all know what a road is, right?
 
 Or maybe, just maybe, we all use wildly or, worse yet, _subtly_ different definitions depending on what sort of problem we are focused on at the moment.
 

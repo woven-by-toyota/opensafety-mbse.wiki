@@ -20,7 +20,7 @@ An asterisk preceding a signal name indicates a creation event. This type of sig
 
 If you look at the destination you will see an initial transition labeled with that event name.
 
-[[images/CCD Creation destination.png]]
+[[images/CCD Initial transition.png]]
 
 
 

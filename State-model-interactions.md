@@ -4,7 +4,7 @@ A state machine may generate a signal to itself or to some other state machine. 
 
 [[images/CCD Signals between states.png]]
 
-To verify that this is really the case, you should be able to see each of the above signals appearing as events handled by the destination state machine table. Any event triggering a transition (as opposed to a can't happen or ignore response) will also appear on that state machine's diagram as well.
+To verify that this is really the case, you should be able to see each of the above signals appearing as events handled by the destination state machine table. Any event triggering a transition (as opposed to a can't happen or ignore response) will also appear on that state machine's diagram as well, as is the case in the example above.
 
 [[images/CCD Dest events.png]]
 

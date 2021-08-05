@@ -2,3 +2,5 @@ A state machine may generate a signal to itself or to some other state machine. 
 
 ### Example
 
+[[images/CCD Signals between states.png]]
+

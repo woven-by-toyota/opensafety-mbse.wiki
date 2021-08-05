@@ -1,0 +1,1 @@
+A state machine may generate a signal which is sent to itself or to some other state machine. The class collaboration diagram only shows those signals sent to 

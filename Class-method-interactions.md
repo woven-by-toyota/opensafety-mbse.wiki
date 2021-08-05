@@ -5,3 +5,5 @@ Certain classes define one or more methods. If so, you will see them on the rele
 This sort of interaction can be represented on the collaboration diagram. It will be associated with an arrow with a solid arrow head to denote that it is a synchronous interaction, as opposed to a singal/event type of interaction.
 
 [[images/CCD Method calls.png]]
+
+To keep a collaboration diagram from being too cluttered, interaction parameters are often omitted. In the example above, the method call parameters that you see on the class diagram do not appear.

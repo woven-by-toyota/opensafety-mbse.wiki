@@ -16,11 +16,11 @@ If you want to dive deeper into the platform independent timing and synchronizat
 
 An asterisk preceding a signal name indicates a creation event. This type of signal will cause an instance of its destination to be created first before the event is delivered.
 
-[[images/CCD Creation event]]
+[[images/CCD Creation event.png]]
 
 If you look at the destination you will see an initial transition labeled with that event name.
 
-[[images/CCD Creation destination]]
+[[images/CCD Creation destination.png]]
 
 
 

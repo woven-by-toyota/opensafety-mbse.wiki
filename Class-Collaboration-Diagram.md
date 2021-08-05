@@ -1,5 +1,9 @@
 A class collaboration diagram gives us a bird's-eye view of communication pathways inside our Vehicle Guidance domain.
 
+The following participants are shown:
+
+[[CCD participants.png]]
+
 Internally, we see interactions among our state machines as well as invocations of methods on some of our classes. For example, we see that the Driving Lane Change state machine may report success to the Multi Lane Maneuver state machine. Whether it does or not for a given scenario is something we would see on a sequence diagram. The class collaboration diagram is true regardless of scenario so it just shows that the success report is possible.
 
 We also see run-time dependencies on supporting domains represented as interactions with external entities. For example, the PANEL external entity serves as a proxy for the instrument panel / driving cockpit. We see that the Driving Lane Change state machine depends on it for activation and detection of the turn indication status.

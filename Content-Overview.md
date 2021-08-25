@@ -1,1 +1,3 @@
 Here is a guide to the content for our August 30, 2021 initial open source release.
+
+Our modeling methodology defines a 'domain' as an internally consistent subject matter. All concepts within a given subject matter should be at the same level of abstraction. The Vehicle Guidance domain refers to all the things (static and dynamic) in the driving environment that influence how an Ego Vehicle operates. For example,

@@ -8,4 +8,4 @@ By modeling this environment we not only establish safe driving choices, we iden
 
 The Vehicle Guidance Domain is partitioned into a set of interconnected subsystems. Some of these have been modeled and included in this release, some are modeled and soon to be released while others are planned. Our focus has been on the fundamental driving elements so that we can combine them, like semantic legos, to define more complex structures.
 
-One of the reasons that we open-sourceing our modeling effort is to encourage collaboration so that we can make faster progress across the currently unmodeleled elements of the driving environment. We're starting out small, but we have plans to scale up!
+One of the reasons that we open-sourceing our modeling effort is to encourage collaboration so that we can make faster progress across the currently unmodeleled elements of the driving environment. We're starting out small, but we look forward to scaling up through community collaboration.

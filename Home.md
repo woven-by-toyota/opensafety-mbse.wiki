@@ -7,3 +7,5 @@ The entire model set is enclosed under what we call the [Vehicle Guidance Domain
 By modeling this environment we not only establish safe driving choices, we identify unsafe options as well. A soft lane division whose Cross OK attribute is set to true may be crossed safely (traffic permitting) while a hard lane division (physical barrier) may not be safely traversed. This one is fairly obvious, but as we build the models we frequently uncover subtle, but significant, edge cases.
 
 The Vehicle Guidance Domain is partitioned into a set of interconnected subsystems. Some of these have been modeled and included in this release, some are modeled and soon to be released while others are planned. Our focus has been on the fundamental driving elements so that we can combine them, like semantic legos, to define more complex structures.
+
+One of the reasons that we open-sourceing our modeling effort is to encourage collaboration so that we can make faster progress across the currently unmodeleled elements of the driving environment.

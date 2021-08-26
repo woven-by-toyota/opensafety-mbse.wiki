@@ -16,4 +16,4 @@ The Vehicle Guidance Domain is partitioned into a set of [interconnected subsyst
 
 ### Open source collaboration
 
-One of the reasons that we open-sourceing our modeling effort is to encourage collaboration so that we can make faster progress across the currently unmodeleled elements of the driving environment. We're starting out small, but we look forward to scaling up through community collaboration. Feel free to initiate dialog in our [discussion group]() if you have questions, comments or wish to collaborate on some level.
+One of the reasons that we open-sourceing our modeling effort is to encourage collaboration so that we can make faster progress across the currently unmodeleled elements of the driving environment. We're starting out small, but we look forward to scaling up through community collaboration. Feel free to initiate dialog in our [discussion group](https://github.com/ToyotaResearchInstitute/opensafety-mbse/discussions) if you have questions, comments or wish to collaborate on some level.

@@ -17,3 +17,7 @@ The Vehicle Guidance Domain is partitioned into a set of [interconnected subsyst
 ### Open source collaboration
 
 One of the reasons that we open-sourceing our modeling effort is to encourage collaboration so that we can make faster progress across the currently unmodeleled elements of the driving environment. We're starting out small, but we look forward to scaling up through community collaboration. Feel free to initiate dialog in our [discussion group](https://github.com/ToyotaResearchInstitute/opensafety-mbse/discussions) if you have questions, comments or wish to collaborate on some level.
+
+### Our modeling language
+
+The models are developed using Executable UML (Unified Modeling Language). It is a mature modeling language supported by a variety of open source tools. Whereas 'UML' refers only to diagram notation, our particular usage (modeling process, execution semantics, etc) has its roots in the Shlaer-Mellor methodology. We'll do our best in this wiki to explain the language enough for model review, but if you want to dive deep we've provided a list of [resources]().

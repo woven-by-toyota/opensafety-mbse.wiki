@@ -1,4 +1,4 @@
-the models can be run just like code. And even translate automatically to code using an open source tool chain.
+The models can be run just like code. And even translate automatically to code using an open source tool chain.
 
 Our models can be run, just like code. We use a modeling methodology evolved specifically for specifying systems in terms of data, logic, constraints, synchronization and computation. A bit like code, but without the all the complexity introduced in a platform specific implementation. Our language, Executable UML (xUML) keeps the focus on the modeled application rules, with a lean set of rules for model execution.
 

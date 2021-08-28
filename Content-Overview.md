@@ -28,9 +28,19 @@ To make it easier to see how the two state models communicate with one another a
 
 #### [Sequence Diagram](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Single-Lane-Change-Sequence-Diagram)
 
-### Subsystems modeled, but not yet released
+### Modeled, soon to be released subsystems
 
-### Subsystems planned, but not yet modeled
+* Intersection
+* Lane Re-configuration
+* Crosswalk
+* Ego Subsystem with signalized intersection traversal
+
+### Subsystems and features planned, but not yet modeled
+
+* Freeway
+* Weather
+* Zones (speed limits, keep clear, train crossing, etc)
+* A lot of other stuff that we may or may not have considered
 
  
 

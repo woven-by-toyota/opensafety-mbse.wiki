@@ -18,7 +18,7 @@ When the Ego Vehicle performs a high level maneuver, such as a lane change or an
 
 This subsystem is also defined by a class model. Two of the relationships in this model have dynamic behavior. This behavior of each is captured in its own lifecycle state model:
 
-#### Driving Lane Change state model
+#### [Driving Lane Change state model](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Lane-Change-State-Model)
 
 #### [Multi Lane Maneuver state model](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Multi-Lane-Change-State-Model)
 

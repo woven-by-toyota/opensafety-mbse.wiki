@@ -16,15 +16,15 @@ It consists of a single class model consisting of a diagram and a set of associa
 
 When the Ego Vehicle performs a high level maneuver, such as a lane change or an intersection approach (or even both simultaneously) it develops relationships with key elements in the immediate driving environment. In the case of a lane change, these elements are defined in the Road Subsystem above. These relationships persist until the maneuver completes in success or failure. Those relationships and their behavior is modeled here.
 
-This subsystem is also defined by a class model. Two of the relationships in this model have dynamic behavior:
+This subsystem is also defined by a class model. Two of the relationships in this model have dynamic behavior. This behavior of each is captured in its own lifecycle state model:
 
-#### Driving Lane Change
+#### Driving Lane Change state model
 
-#### Multi Lane Maneuver
+#### Multi Lane Maneuver state model
 
 #### Collaboration View
 
-To make it easier to see how the two state models communicate with one another as well as with entities external to the Vehicle Guidance Domain, a Class Collaboration Diagram is provided. This is not a true model in the sense of the classes and states.
+To make it easier to see how the two state models communicate with one another as well as with entities external to the Vehicle Guidance Domain, a Class Collaboration Diagram is provided. This diagram does not add any additional model content, but it provides a nice overview of intercommunication.
 
 
  

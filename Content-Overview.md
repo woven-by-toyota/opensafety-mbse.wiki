@@ -26,6 +26,7 @@ This subsystem is also defined by a class model. Two of the relationships in thi
 
 To make it easier to see how the two state models communicate with one another as well as with entities external to the Vehicle Guidance Domain, a Class Collaboration Diagram is provided. This diagram does not add any additional model content, but it provides a nice overview of intercommunication.
 
+#### [Sequence Diagram](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Single-Lane-Change-Sequence-Diagram)
 
  
 

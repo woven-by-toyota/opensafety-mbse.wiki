@@ -30,7 +30,8 @@ To make it easier to see how the two state models communicate with one another a
 
 ### Modeled, soon to be released subsystems
 
-* Intersection
+* Angular Intersection
+* Circular Intersection
 * Lane Re-configuration
 * Crosswalk
 * Ego Subsystem with signalized intersection traversal

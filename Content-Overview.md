@@ -22,6 +22,10 @@ This subsystem is also defined by a class model. Two of the relationships in thi
 
 #### Multi Lane Maneuver
 
+#### Collaboration View
+
+To make it easier to see how the two state models communicate with one another as well as with entities external to the Vehicle Guidance Domain, a Class Collaboration Diagram is provided. This is not a true model in the sense of the classes and states.
+
 
  
 

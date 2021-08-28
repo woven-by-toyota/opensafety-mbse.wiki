@@ -12,7 +12,7 @@ This subsystem focuses on fundamental aspects of the road such as lane structure
 
 #### [Ego Subsystem](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Ego-Subsystem-Overview)
 
-Here
+When the Ego Vehicle performs a high level maneuver, such as a lane change or an intersection approach (or even both simultaneously) it develops relationships with key elements in the immediate driving environment. In the case of a lane change, these elements are defined in the Road Subsystem above. These relationships persist until the maneuver completes in success or failure. Those relationships and their behavior is modeled here. 
 
 
 

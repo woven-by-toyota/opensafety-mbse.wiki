@@ -1,0 +1,1 @@
+Whereas a state model shows what CAN happen, a sequence diagram shows, for a given scenario, what does actually happen.

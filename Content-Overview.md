@@ -6,13 +6,24 @@ Within this domain are a set of interlocking subsystems. Each is at the same lev
 
 ## Released Subsystems
 
-#### [Road Subsystem](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Road-Subsystem-Overview)
+### [Road Subsystem](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Road-Subsystem-Overview)
 
 This subsystem focuses on fundamental aspects of the road such as lane structure, lane types, legal traffic flow patterns and, most importantly, the definition of the term 'road' itself.
 
-#### [Ego Subsystem](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Ego-Subsystem-Overview)
+It consists of a single class model consisting of a diagram and a set of associated model descriptions.
 
-When the Ego Vehicle performs a high level maneuver, such as a lane change or an intersection approach (or even both simultaneously) it develops relationships with key elements in the immediate driving environment. In the case of a lane change, these elements are defined in the Road Subsystem above. These relationships persist until the maneuver completes in success or failure. Those relationships and their behavior is modeled here. 
+### [Ego Subsystem](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Ego-Subsystem-Overview)
+
+When the Ego Vehicle performs a high level maneuver, such as a lane change or an intersection approach (or even both simultaneously) it develops relationships with key elements in the immediate driving environment. In the case of a lane change, these elements are defined in the Road Subsystem above. These relationships persist until the maneuver completes in success or failure. Those relationships and their behavior is modeled here.
+
+This subsystem is also defined by a class model. Two of the relationships in this model have dynamic behavior:
+
+#### Driving Lane Change
+
+#### Multi Lane Maneuver
+
+
+ 
 
 
 

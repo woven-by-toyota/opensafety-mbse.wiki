@@ -2,7 +2,7 @@ Welcome to Toyota Research Institute's Open Source Safety MBSE project!
 
 Here we build models of the real world driving environment that are both [platform independent](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Platform-Independent-Models) and [executable](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Executable-Models). For more information please see the [Medium blog post](https://toyotaresearch.medium.com/20216ddaffb7) announcing our project.
 
-If you want to go straight to the model content, start here for a [content overview]().
+If you want to go straight to the model content, start here for a [content overview](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Content-Overview).
 
 ### The Vehicle Guidance Domain
 

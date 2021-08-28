@@ -40,6 +40,7 @@ To make it easier to see how the two state models communicate with one another a
 * Freeway
 * Weather
 * Zones (speed limits, keep clear, train crossing, etc)
+* Lane restrictions (commuter and other special purpose lanes)
 * A lot of other stuff that we may or may not have considered
 
  

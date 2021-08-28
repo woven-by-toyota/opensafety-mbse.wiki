@@ -20,7 +20,7 @@ This subsystem is also defined by a class model. Two of the relationships in thi
 
 #### Driving Lane Change state model
 
-#### Multi Lane Maneuver state model
+#### [Multi Lane Maneuver state model](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Multi-Lane-Change-State-Model)
 
 #### Collaboration View
 

@@ -12,4 +12,7 @@ For example, our Traveling Ego Vehicle is assigned a target Driving Lane (relati
 
 Since the Ego Vehicle is typically in motion, it is continually developing relationships in this manner. Note however, that the avialable relationships depend entirely on the immediate driving environment.
 
+#### Early release scope
+In this early release of our driving environment models, the Multi Lane Change Maneuver is the only available behavior. But stay tuned since signalized intersection traversal is coming up next!
+
 

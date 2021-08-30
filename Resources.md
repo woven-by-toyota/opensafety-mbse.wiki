@@ -10,5 +10,7 @@ Here is a list of resources that may aid in understanding the content of our sit
 
 ## Blogs and Papers
 
+[Time and Synchronization in Executable UML, Leon Starr](https://www.modelint.com/time-and-synchronization-in-executable-uml)
+
 
 

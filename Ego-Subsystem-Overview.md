@@ -10,8 +10,6 @@ When the Ego Vehicle performs a high level maneuver, such as a lane change or an
 
 For example, our Traveling Ego Vehicle is assigned a target Driving Lane (relationship R157). This relationship is manifested as the Multi Lane Maneuver class. An instance of this class comes into existence and then executes each necessary Driving Lane Change until either the target is attained, in which case the target lane becomes the new Active Driving Lane, or it fails in one of numerous scenarios. In either case, the Multi Lane Maneuver instance terminates (deletes itself) upon completion.
 
-Since the Ego Vehicle is typically in motion, these are dynamic relationships, continually created and deleted as the vehicle travels along.
-
-These relationships persist until the maneuver completes in success or failure.
+Since the Ego Vehicle is typically in motion, it is continually developing relationships in this manner. Note however, that the avialable relationships depend entirely on the immediate driving environment.
 
 

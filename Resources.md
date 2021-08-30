@@ -6,7 +6,7 @@ Here is a list of resources that may aid in understanding the content of our sit
 
 ## Books
 
-Models to Code book by Leon Starr
+[Models to Code, Apress 2017, Leon Starr, Andrew Mangogna, Stephen Mellor](www.modelstocode.com)
 
 ## Blogs and Papers
 

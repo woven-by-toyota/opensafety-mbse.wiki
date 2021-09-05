@@ -1,4 +1,5 @@
 I am a sidebar
+---
 
 - [[Stuff]]
   - [[Stuff#more]]

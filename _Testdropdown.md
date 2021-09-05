@@ -15,3 +15,7 @@ I am a sidebar
 + markdown list 2
 
 </details>
+
+| foo | bar |
+| --- | --- |
+| baz | bim |

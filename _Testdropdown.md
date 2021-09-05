@@ -1,3 +1,11 @@
+I am a sidebar
+
+- [[Stuff]]
+  - [[Stuff#more]]
+- [Some link]()
+
+
+
 <details>
 <summary>Heading</summary>
 

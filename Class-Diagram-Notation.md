@@ -20,7 +20,7 @@ An identifier is a set of one or more attributes, belonging to the same class, w
 
 A class may have more than one identifier. On the class diagram identifiers start as `{I}` counting up as `{I2}`, `{I3}`, etc. The same attribute may participate in more than one identifier.
 
-## Relationships
+### Relationships
 A relationship represents a rule by which instances of one (or the same class) may connect with one an other to reflect a constant or dynamic real world correspondence in the modeled subject matter.
 
 If you are familiar with UML notation, you will notice that we aren't using something a little different for relationships. Here is a key you can use.

@@ -19,5 +19,5 @@ The following short videos describe the fundamental concepts behind the Road Sub
 1. [Road Segments: Modeling left and right edges in crossing roads](https://youtu.be/axL6XhPITw4)
 1. [Modeling the legal direction of traffic](https://youtu.be/0emc1FZDYtQ)
 1. [Modeling lane divisions and the organized flow of traffic](https://youtu.be/KOckLy1Aq78)
-1. [Modeling the many different kinds of lanes](https://youtu.be/WiQqljatsUg)
-1. [Road 6](https://youtu.be/Zxpec6XvoDc)
+1. [Modeling fundamental lane categories](https://youtu.be/WiQqljatsUg)
+1. [Modeling special usage lanes and subsystem summary](https://youtu.be/Zxpec6XvoDc)

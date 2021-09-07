@@ -23,4 +23,4 @@ A class may have more than one identifier. On the class diagram identifiers star
 ## Relationships
 A relationship represents a rule by which instances of one (or the same class) may connect with one an other to reflect a constant or dynamic real world correspondence in the modeled subject matter.
 
-If you are familiar with UML notation, you will notice that we aren't using something different for relationships.
+If you are familiar with UML notation, you will notice that we aren't using something a little different for relationships. Here is a key you can use.

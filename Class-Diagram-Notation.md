@@ -13,6 +13,8 @@ In addition to a class name, we sometimes show an alias as an abbreviated name i
 ### Attributes
 Each attribute is a characteristic that must apply to all instances of a class at all times. If an attribute is seen to be not-applicable or not-defined for any given instance of a class, then the model must be refactored. This is consistent with the 'same properties' aspect of the functional definition of a class.
 
+Each attribute has an associated type (data type). An attribute that is non-referential (does not refer to some attribute in another class) is labeled with its type in the class rectangle. A referential attribute will be tagged with `{R<num>, ...}`. If you follow the referenced relationships you will eventually land on its type in the class where it is originally defined.
+
 ## Relationships
 A relationship represents
 If you are familiar with UML notation, you will notice that we aren't using something different for relationships.

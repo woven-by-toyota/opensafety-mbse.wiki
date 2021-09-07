@@ -10,3 +10,14 @@ The Road Subsystem and its class model attempt to nail down a detailed, useful a
 
 This class model describes the fundamental structure of the roadway: lanes, lane divisions, road segments, road edges, traffic flow, etc.
 Having defined roads and their structure, we obtain the lego-like semantic building blocks we will need to define more complex aspects such as intersections, lane turns, crosswalks and onward. These will be detailed in other connecting subsystems.
+
+## Road Subsystem Videos
+
+The following short videos describe the fundamental concepts behind the Road Subsystem class model. It's a good idea to watch these before reading the models.
+
+[Road 1](https://youtu.be/VyUKnOj9K2g)
+[Road 2](https://youtu.be/axL6XhPITw4)
+[Road 3](https://youtu.be/0emc1FZDYtQ)
+[Road 4](https://youtu.be/KOckLy1Aq78)
+[Road 5](https://youtu.be/WiQqljatsUg)
+[Road 6](https://youtu.be/Zxpec6XvoDc)

@@ -1,0 +1,3 @@
+Whereas a class model defines abstractions, data, logic and constraints and a state model defines synchronization and context, the third facet of Executable UML is action language. It specifies the actual computation.
+
+In Executable UML there are four kinds of activities: class method, state activity, domain operation, external entity operation. For the most part you will be concerned with the first two. 

@@ -15,6 +15,12 @@ Each attribute is a characteristic that must apply to all instances of a class a
 
 Each attribute has an associated type (data type). An attribute that is non-referential (does not refer to some attribute in another class) is labeled with its type in the class rectangle. A referential attribute will be tagged with `{R<num>, ...}`. If you follow the referenced relationships you will eventually land on its type in the class where it is originally defined.
 
+### Identifiers
+An identifier is a set of one or more attributes, belonging to the same class, with the following property: if you supply a value for each attribute and search the class's current instance population at a given point in time you will find exactly one or zero corresponding instances.
+
+A class may have more than one identifier. On the class diagram identifiers start as `{I}` counting up as `{I2}`, `{I3}`, etc. The same attribute may participate in more than one identifier.
+
 ## Relationships
-A relationship represents
+A relationship represents a rule by which instances of one (or the same class) may connect with one an other to reflect a constant or dynamic real world correspondence in the modeled subject matter.
+
 If you are familiar with UML notation, you will notice that we aren't using something different for relationships.

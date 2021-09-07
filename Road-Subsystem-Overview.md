@@ -20,4 +20,4 @@ The following short videos describe the fundamental concepts behind the Road Sub
 1. [Modeling the legal direction of traffic](https://youtu.be/0emc1FZDYtQ)
 1. [Modeling lane divisions and the organized flow of traffic](https://youtu.be/KOckLy1Aq78)
 1. [Modeling fundamental lane categories](https://youtu.be/WiQqljatsUg)
-1. [Modeling special usage lanes and subsystem summary](https://youtu.be/Zxpec6XvoDc)
+1. [Modeling special usage lanes and subsystem recap](https://youtu.be/Zxpec6XvoDc)

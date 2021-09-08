@@ -15,9 +15,9 @@ Having defined roads and their structure, we obtain the lego-like semantic build
 
 The following short videos describe the fundamental concepts behind the Road Subsystem class model. It's a good idea to watch these before reading the models.
 
-1. [What is a road, exactly?](https://youtu.be/VyUKnOj9K2g)
-1. [Road Segments: Modeling left and right edges in crossing roads](https://youtu.be/axL6XhPITw4)
-1. [Modeling the legal direction of traffic](https://youtu.be/0emc1FZDYtQ)
-1. [Modeling lane divisions and the organized flow of traffic](https://youtu.be/KOckLy1Aq78)
-1. [Modeling fundamental lane categories](https://youtu.be/WiQqljatsUg)
-1. [Modeling special usage lanes and subsystem recap](https://youtu.be/Zxpec6XvoDc)
+1. [What is a road, exactly?](https://youtu.be/qR97D33aVPU)
+1. [Road Segments: Modeling left and right edges in crossing roads](https://youtu.be/z8-PxdEAy20)
+1. [Modeling the legal direction of traffic](https://youtu.be/QJfGsL1Huos)
+1. [Modeling lane divisions and the organized flow of traffic](https://youtu.be/KkDmUF4iCHU)
+1. [Modeling fundamental lane categories](https://youtu.be/749lw-DcHCw)
+1. [Modeling special usage lanes and subsystem recap](https://youtu.be/FHC8MfDdVmA)

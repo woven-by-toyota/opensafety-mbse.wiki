@@ -12,5 +12,7 @@
 
 ---
 
-## Executable UML
+## Our Modeling Language
+
+---
 

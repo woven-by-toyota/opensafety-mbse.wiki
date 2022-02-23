@@ -1,6 +1,6 @@
 ## Featured Videos
 
-### [Reference Models of the Driving Environment](https://www.youtube.com/watch?v=NxzrRSCcTPA)
+### [Reference Models of the Driving Environment](https://youtu.be/NxzrRSCcTPA)
 
 ## Featured Behaviors
 

@@ -37,6 +37,8 @@
 
 ### [[Class Method Interactions]]
 
+### [[External Entity Interaction]]
+
 ### [[Action Language Concepts]]
 
 

@@ -1,3 +1,9 @@
+## Featured Behaviors
+
+### Single Driving Lane Change
+
+---
+
 ## Vehicle Guidance Domain
 
 ### [[Road Subsystem]]

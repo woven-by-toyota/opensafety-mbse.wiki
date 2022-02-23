@@ -37,6 +37,8 @@
 
 ### [[Class Collaboration Diagram]]
 
+### [[State Model Interactions]]
+
 ### [[Class Method Interactions]]
 
 ### [[External Entity Interaction]]

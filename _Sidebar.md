@@ -27,9 +27,9 @@
 
 ## Our Modeling Language
 
-### [Class Collaboration Diagram]
+### [[Class Collaboration Diagram]]
 
-### [Action Language Concepts]
+### [[Action Language Concepts]]
 
 ---
 

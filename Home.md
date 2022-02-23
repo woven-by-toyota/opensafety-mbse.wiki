@@ -5,7 +5,7 @@ Here we build reference models of the real world driving environment that are bo
 If you are new to Model Based Systems Engineering (MBSE) or curious as to how we are applying MBSE principles to projects within TRI, watch [this video](https://www.youtube.com/watch?v=NxzrRSCcTPA). It will help establish an appropriate mental model as you explore the details within this site.
 
 
-Another good start before diving in is the series of short videos listed at the bottom of the [[Road Subsystem Overview]] page.
+Another good start before diving in is the series of short videos listed at the bottom of the [[Road Subsystem]] overview page.
 
 
 If you want to go straight to the model content, start here for a [content overview](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Content-Overview).

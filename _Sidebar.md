@@ -2,7 +2,7 @@
 
 ### Road Subsystem
 
-### Ego Subsystem
+### [[Ego Subsystem]]
 
 ### Intersection Subsystem
 

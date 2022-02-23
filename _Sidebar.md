@@ -29,6 +29,8 @@
 
 ### [[Executable Models]]
 
+### [[Platform Independent Models]]
+
 ### [[Class Diagram Concepts]]
 
 ### [[Class Model Descriptions]]

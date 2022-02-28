@@ -2,9 +2,9 @@ In California and many other places, it is customary to number Driving Lanes fro
 
 ### Identifiers
 
-. Number + LCS + Road segment
-. Inside division + LCS + Road segment
-. Outside division + LCS + Road segment
+1. Number + LCS + Road segment
+2. Inside division + LCS + Road segment
+3. Outside division + LCS + Road segment
 
 `I1`: California lane numbers are unique within each Lane Configuration Segment (LCS). Each time the Lanes are reconfigured (merge, split, etc occurs) the numbering must be re-evaluated. The number of any given Driving Lane can change from LCS to LCS within the same Conduit.
 

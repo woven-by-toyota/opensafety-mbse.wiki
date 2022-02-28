@@ -4,7 +4,9 @@
 
 ---
 
-## [[The Vehicle Guidance Domain]]
+## The Vehicle Guidance Domain
+
+### Domain Description
 
 ### [[Road Subsystem]]
 

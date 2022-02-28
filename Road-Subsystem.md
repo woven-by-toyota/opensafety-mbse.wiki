@@ -24,6 +24,8 @@ The following short videos describe the fundamental concepts behind the Road Sub
 1. [Modeling fundamental lane categories](https://youtu.be/749lw-DcHCw)
 1. [Modeling special usage lanes and subsystem recap](https://youtu.be/FHC8MfDdVmA)
 
+### Class Model
+
 Subsystem range: 1-49 (for numbering relationships on class diagram)
 
 #### [Class Diagram](https://github.com/ToyotaResearchInstitute/opensafety-mbse/blob/main/vehicle-guidance-domain/road-subsystem/class-model/road-subsystem-class-diagram.pdf)

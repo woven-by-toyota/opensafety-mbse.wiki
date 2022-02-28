@@ -10,14 +10,7 @@ Our models are created by systematic human analysis of the driving environment w
 
 Since these models are not part of any specific autonomous software design we are able to share them with the autonomous and functional safety community. In fact, we look forward to collaborating with these communities to improve and extend these models and make them as widely useful as possible.
 
-
- that are both [platform independent](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Platform-Independent-Models) and [executable](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Executable-Models). For more information please see the [Medium blog post]() announcing our project.
-
-If you are new to Model Based Systems Engineering (MBSE) or curious as to how we are applying MBSE principles to projects within TRI, watch [this video](https://www.youtube.com/watch?v=NxzrRSCcTPA).
-
-Another good start before diving in is the series of short videos listed at the bottom of the [[Road Subsystem]] overview page.
-
-If you want to go straight to the model content, start here for a [content overview](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Content-Overview).
+Before diving into the materials on our site, we recommend taking a look at our introductory [video](https://www.youtube.com/watch?v=NxzrRSCcTPA) and medium blog article().
 
 ### The Vehicle Guidance Domain
 

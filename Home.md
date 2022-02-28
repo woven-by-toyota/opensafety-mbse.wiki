@@ -42,6 +42,8 @@ The Vehicle Guidance Domain is broken down into a set of [interconnected subsyst
 
 Modeled reference driving maneuvers such as a lane change or an intersection traversal will be highlighted in this section.
 
+We will be uploading new models periodically. All unlinked resources in the sidebar will be linked in a future release.
+
 #### Our Modeling Language
 
 The models are developed using Executable UML (Unified Modeling Language). It is a mature modeling language supported by a variety of open source tools. Whereas 'UML' refers only to diagram notation, our particular usage (modeling process, execution semantics, etc) has its roots in the Shlaer-Mellor methodology. We'll do our best in this wiki to explain the language enough for model review, but if you want to dive deep we've provided a list of [resources](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Resources).

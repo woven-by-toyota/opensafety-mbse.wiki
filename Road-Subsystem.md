@@ -1,4 +1,4 @@
-_mint.sm-meta.action.td.1 / Leon Starr / Version 4.3.2_
+_tri.guidance.road.td.1a / Leon Starr / Version 2.2.1 / 2021-7-23_
 
 This subsystem is a good starting point for understanding the class metamodel. Here the focus is on classes, attributes, identifiers, referential and derived attributes.
 

@@ -4,7 +4,7 @@ This subsystem is a good starting point for understanding the class metamodel. H
 
 Subsystem range: 20-49
 
-#### [Class Diagram]()
+#### [Class Diagram](https://github.com/ToyotaResearchInstitute/opensafety-mbse/blob/main/vehicle-guidance-domain/road-subsystem/class-model/road-subsystem-class-diagram.pdf)
 
 ##### Class descriptions
 

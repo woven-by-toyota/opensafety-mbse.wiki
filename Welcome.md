@@ -28,6 +28,8 @@ Various features of our models make it easy to explore test coverage for a varie
 
 These models can serve as the basis for establishing objective standards for driving behaviors. Our driving lane change behavior model, for example could define the macro level features of a correct lane change including a description of all recovery scenarios where such a lane change fails to complete.
 
+### How everything is organized
+
 ### The Vehicle Guidance Domain
 
 The entire model set is enclosed under what we call the [Vehicle Guidance Domain](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/The-Vehicle-Guidance-Domain). In our language (Executable UML) a 'domain' characterizes a consistent level of abstraction. Vehicle Guidance is concerned with real world things (both static and dynamic) in the driving environment that influence driving choices and behavior. Lane divisions on the road, for example, influence where a vehicle should (and should not) be driving. In general, the immediate driving environment constrains and influences the driver's options.

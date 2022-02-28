@@ -2,13 +2,6 @@
 
 ### [Reference Models of the Driving Environment](https://youtu.be/NxzrRSCcTPA)
 
-## Featured Behaviors
-
-### Single Driving Lane Change
-
-### Multi Lane Maneuver
-
-### Intersection Traversal
 ---
 
 ## [[The Vehicle Guidance Domain]]
@@ -22,6 +15,16 @@
 ### Crosswalk Subsystem
 
 ### Lane Reconfiguration Subsystem
+
+---
+
+## Featured Behaviors
+
+### Single Driving Lane Change
+
+### Multi Lane Maneuver
+
+### Intersection Traversal
 
 ---
 

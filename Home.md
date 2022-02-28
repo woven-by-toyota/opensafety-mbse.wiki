@@ -42,7 +42,7 @@ The Vehicle Guidance Domain is broken down into a set of [interconnected subsyst
 
 Modeled reference driving maneuvers such as a lane change or an intersection traversal will be highlighted in this section.
 
-**We will be uploading new models periodically. All unlinked resources in the sidebar will be linked in a future release.**
+**Note:** We will be uploading new models periodically. All unlinked resources in the sidebar will be linked in a future release.
 
 #### Our Modeling Language
 

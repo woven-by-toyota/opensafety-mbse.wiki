@@ -1,0 +1,12 @@
+// vi:syntax=asciidoc
+
+See description of Left Road Edge.
+
+===== Identifiers
+
+. Road segment + Side
+
+===== Attributes
+
+(No non-referential attributes)
+

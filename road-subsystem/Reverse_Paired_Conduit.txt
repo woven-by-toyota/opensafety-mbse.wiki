@@ -1,0 +1,14 @@
+// vi:syntax=asciidoc
+
+Any Conduit where traffic flows opposite of the legal flow of traffic in the Ego Vehicle’s current Conduit.
+
+image::Reverse_Paired_Conduit.png[]
+
+===== Identifiers
+
+. Road segment
+
+===== Attributes
+
+(No non-referential attributes)
+

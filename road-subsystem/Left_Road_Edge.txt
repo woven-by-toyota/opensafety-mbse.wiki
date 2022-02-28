@@ -1,0 +1,14 @@
+// vi:syntax=asciidoc
+
+Left and Right Edges are abstracted independently to provide a clear definition of Road and distinguish it from non-road areas such as parking lots.
+
+===== Identifiers
+
+. Road segment + Side
+
+===== Attributes
+
+*Side*
+
+(No non-referential attributes)
+

@@ -1,0 +1,12 @@
+// vi:syntax=asciidoc
+
+A Shoulder Lane on the inside of a Conduit.
+
+===== Identifiers
+
+.  Inside division + Outside division + Road segment
+
+===== Attributes
+
+(No non-referential attributes)
+

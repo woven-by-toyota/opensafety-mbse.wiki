@@ -14,19 +14,19 @@ From the perspective of an Ego Vehicle facing multiple forking Roads, as shown b
 
 ### Attributes
 
-*ID*
+#### ID
 
 Each Road Segment is assigned a unique ID upon detection.
 
 **Type:** Road ID based on Nominal type
 
-*Grade*
+#### Grade
 
 The detected or marked grade of this Road Segment indicating its slope immediately up ahead.
 
 **Type:** Road Grade
 
-*Pavement*
+#### Pavement
 
 The category of surface material detected immediately up ahead.
 
@@ -34,19 +34,19 @@ _Note: The Lane Reconfiguration Subsystem will capture distances further ahead w
 
 **Type:** Surface Material
 
-*Condition*
+#### Condition
 
 The overall quality of the surface.
 
 **Type:** Surface Condition
 
-*Width*
+#### Width
 
 The average distance between the left and right boundaries from the front of the Ego Vehicle to some predetermined distance forward.
 
 **Type:** Distance
 
-*Weathering*
+#### Weathering
 
 The effect of weather on the road surface such as icy, wet, dry and so forth.
 

@@ -14,7 +14,7 @@ Before diving into the materials on our site, we recommend taking a look at our 
 
 ### Potential uses of these models
 
-#### Validation
+#### Cross platform validation
 
 Our modeling language, Executable UML, allows us to put enough detail into the models so that they may be executed on a model execution platform. This makes it possible to run the models against driving logs to validate the behavior of specific driving maneuvers. Since the models make no assumptions about any particular platform design, they can be used to validate any vendor's vehicle platform.
 
@@ -22,9 +22,9 @@ Our modeling language, Executable UML, allows us to put enough detail into the m
 
 Various features of our models make it easy to explore test coverage for a variety environmental and behavior combinations. For example, we use state tables to cross driving events against contexts (states) of a given driving behavior.
 
-#### Clarification of requirements
+#### Transparent behavior reference
 
-By developing a detailed 
+These models can serve as the basis for establishing objective standards for driving behaviors. Our driving lane change behavior model, for example could define the macro level features of a correct lane change including a description of all recovery scenarios where such a lane change fails to complete.
 
 ### The Vehicle Guidance Domain
 

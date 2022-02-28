@@ -2,7 +2,7 @@ Here is a guide to the content for our initial open source release.
 
 At the top level we have the [Vehicle Guidance domain](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/The-Vehicle-Guidance-Domain)
 
-This domain is composed of a set of interlocking subsystems. Each is at the same level of abstraction, but covers different aspects of the driving environment. So far only two subsystems are available with more to be released in the coming weeks and months. As some of these subsystems increase in size we may refactor them for easier management.
+This domain is composed of a set of connected subsystems. Each is at the same level of abstraction, but covers different aspects of the driving environment. So far only two subsystems are available with more to be released in the coming weeks and months. As some of these subsystems increase in size we may refactor them for easier management.
 
 ## Released Subsystems
 

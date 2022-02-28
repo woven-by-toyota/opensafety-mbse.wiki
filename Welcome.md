@@ -38,12 +38,15 @@ The entire model set is encompassed by what we call the [Vehicle Guidance Domain
 
 The Vehicle Guidance Domain is broken down into a set of [interconnected subsystems](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Content-Overview). Some of these subsystems have been modeled and included in this release, some are modeled and soon to be released while others are planned. Our focus has been on the fundamental driving elements so that we can combine them, like semantic legos, to define more complex structures.
 
+#### Featured Behaviors
 
+Modeled reference driving maneuvers such as a lane change or an intersection traversal will be highlighted in this section.
 
-### Open source collaboration
+#### Our Modeling Language
+
+The models are developed using Executable UML (Unified Modeling Language). It is a mature modeling language supported by a variety of open source tools. Whereas 'UML' refers only to diagram notation, our particular usage (modeling process, execution semantics, etc) has its roots in the Shlaer-Mellor methodology. We'll do our best in this wiki to explain the language enough for model review, but if you want to dive deep we've provided a list of [resources](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Resources).
+
+### Why open source?
 
 One of the reasons that we open-sourceing our modeling effort is to encourage collaboration so that we can make faster progress across the currently unmodeleled elements of the driving environment. We're starting out small, but we look forward to scaling up through community collaboration. Feel free to initiate dialog in our [discussion group](https://github.com/ToyotaResearchInstitute/opensafety-mbse/discussions) if you have questions, comments or wish to collaborate on some level.
 
-### Our modeling language
-
-The models are developed using Executable UML (Unified Modeling Language). It is a mature modeling language supported by a variety of open source tools. Whereas 'UML' refers only to diagram notation, our particular usage (modeling process, execution semantics, etc) has its roots in the Shlaer-Mellor methodology. We'll do our best in this wiki to explain the language enough for model review, but if you want to dive deep we've provided a list of [resources](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Resources).

@@ -38,6 +38,8 @@ Subsystem range: 1-49 (for numbering relationships on class diagram)
 + [[Conduit]]
 + [[Country]]
 + [[Dedicated Bike Lane]]
++ [[Division Transition]]
++ [[Driving Lane Order]]
 + [[Road Segment]]
 
 ##### Relationship descriptions

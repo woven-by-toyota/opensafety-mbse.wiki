@@ -16,7 +16,7 @@ In California and many other places, it is customary to number Driving Lanes fro
 
 In California, Driving Lanes are numbered sequentially, beginning with 1, from the innermost to outermost within a Conduit. Since there is no internationally accepted numbering method, this one is proposed.
 
-[[images/road-subsystem/driving-Lane-order-10.jpg]]
+[[images/road-subsystem/driving-lane-order-10.jpg]]
 
 **Type:** Driving Lane Number based on the Ordinal type (1, 2, …)
 

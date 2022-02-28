@@ -24,7 +24,7 @@
 
 ### [Multi Lane Maneuver](https://github.com/ToyotaResearchInstitute/opensafety-mbse/blob/main/vehicle-guidance-domain/ego-subsystem/behavior-models/lane-change-behavior/models/multi-lane-maneuver-state-machine-diagram.pdf)
 
-### Intersection Traversal (next release)
+### Intersection Traversal
 ---
 
 ## Our Modeling Language

@@ -14,6 +14,8 @@ Before diving into the materials on our site, we recommend taking a look at our 
 
 ### Potential uses of these models
 
+Here are just a few possibilities we have considered.
+
 #### Cross platform validation
 
 Our modeling language, Executable UML, allows us to put enough detail into the models so that they may be executed on a model execution platform. This makes it possible to run the models against driving logs to validate the behavior of specific driving maneuvers. Since the models make no assumptions about any particular platform design, they can be used to validate any vendor's vehicle platform.

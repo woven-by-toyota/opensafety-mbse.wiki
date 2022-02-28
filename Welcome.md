@@ -14,6 +14,10 @@ Before diving into the materials on our site, we recommend taking a look at our 
 
 ### Potential uses of these models
 
+#### Validation
+
+Our modeling language, Executable UML, allows us to put enough detail into the models so that they may be executed on a model execution platform. This makes it possible to run the models against driving logs to validate the behavior of specific driving maneuvers.
+
 ### The Vehicle Guidance Domain
 
 The entire model set is enclosed under what we call the [Vehicle Guidance Domain](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/The-Vehicle-Guidance-Domain). In our language (Executable UML) a 'domain' characterizes a consistent level of abstraction. Vehicle Guidance is concerned with real world things (both static and dynamic) in the driving environment that influence driving choices and behavior. Lane divisions on the road, for example, influence where a vehicle should (and should not) be driving. In general, the immediate driving environment constrains and influences the driver's options.

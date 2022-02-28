@@ -16,7 +16,15 @@ Before diving into the materials on our site, we recommend taking a look at our 
 
 #### Validation
 
-Our modeling language, Executable UML, allows us to put enough detail into the models so that they may be executed on a model execution platform. This makes it possible to run the models against driving logs to validate the behavior of specific driving maneuvers.
+Our modeling language, Executable UML, allows us to put enough detail into the models so that they may be executed on a model execution platform. This makes it possible to run the models against driving logs to validate the behavior of specific driving maneuvers. Since the models make no assumptions about any particular platform design, they can be used to validate any vendor's vehicle platform.
+
+#### Exploration of edge cases
+
+Various features of our models make it easy to explore test coverage for a variety environmental and behavior combinations. For example, we use state tables to cross driving events against contexts (states) of a given driving behavior.
+
+#### Clarification of requirements
+
+By developing a detailed 
 
 ### The Vehicle Guidance Domain
 

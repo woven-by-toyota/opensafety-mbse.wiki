@@ -1,6 +1,11 @@
 Welcome to Toyota Research Institute's Open Source Safety MBSE project!
 
-Here we build reference models of the real world driving environment that are both [platform independent](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Platform-Independent-Models) and [executable](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Executable-Models). For more information please see the [Medium blog post]() announcing our project.
+Here we are building reference models of the real world driving environment. These models will cover roads, lanes, crosswalks, intersections, traffic, weather—essentially all of the large scale elements encountered by an autonomous vehicle as it drives along.
+
+These are not machine learning models.
+
+
+ that are both [platform independent](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Platform-Independent-Models) and [executable](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Executable-Models). For more information please see the [Medium blog post]() announcing our project.
 
 If you are new to Model Based Systems Engineering (MBSE) or curious as to how we are applying MBSE principles to projects within TRI, watch [this video](https://www.youtube.com/watch?v=NxzrRSCcTPA).
 

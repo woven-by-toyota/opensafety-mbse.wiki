@@ -2,7 +2,9 @@ Welcome to Toyota Research Institute's Open Source Safety MBSE project!
 
 Here we are building reference models of the real world driving environment. These models cover roads, lanes, crosswalks, intersections, traffic, weather—essentially all of the large scale elements encountered by an autonomous vehicle as it drives along.
 
-The models being developed and shared on this site are not machine learning models. Rather, they serve as a human readable safety check against such models.
+The models being developed and shared on this site are not machine learning models.
+
+Rather, they serve as a human readable safety check against such models.
 
 Our models are created by systematic human analysis of the driving environment with an eye toward establishing a detailed semantic model (vocabulary) for defining all of the components, and the real world logic and policies that define a roadway, intersection, parking lot and so forth. We then layer macro level driving behaviors on top of these environmental models to describe how safe and legal behaviors should progress relative to the environmental elements.
 

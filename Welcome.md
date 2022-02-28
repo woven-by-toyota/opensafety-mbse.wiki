@@ -34,9 +34,11 @@ As you navigate using the sidebar to the right you will see these main categorie
 
 #### Featured behaviors
 
-#### Vehicle Guidance subsystems
+#### The Vehicle Guidance Domain
 
-The entire model set is enclosed under what we call the [Vehicle Guidance Domain](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/The-Vehicle-Guidance-Domain). In our language (Executable UML) a 'domain' characterizes a consistent level of abstraction. Vehicle Guidance is concerned with real world things (both static and dynamic) in the driving environment that influence driving choices and behavior. Lane divisions on the road, for example, influence where a vehicle should (and should not) be driving. In general, the immediate driving environment constrains and influences the driver's options.
+The entire model set is encompassed by what we call the [Vehicle Guidance Domain](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/The-Vehicle-Guidance-Domain). The term 'domain' does not refer to an operational domain. In our modeling language the term 'domain' characterizes a distinct subject matter. Our subject matter, Vehicle Guidance, is concerned with real world things and policies (both static and dynamic) in the driving environment that influence driving choices and behavior. Lane divisions on the road, for example, influence where a vehicle should (and should not) be driving. In general, the immediate driving environment constrains and influences the driver's options.
+
+The Vehicle Guidance Domain is broken down into a set of [interconnected subsystems](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Content-Overview). Some of these subsystems have been modeled and included in this release, some are modeled and soon to be released while others are planned. Our focus has been on the fundamental driving elements so that we can combine them, like semantic legos, to define more complex structures.
 
 ### Modeling the real world driving environment
 
@@ -44,7 +46,7 @@ By modeling this environment we not only establish safe driving choices, we iden
 
 ### Subsystem breakdown
 
-The Vehicle Guidance Domain is partitioned into a set of [interconnected subsystems](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Content-Overview). Some of these have been modeled and included in this release, some are modeled and soon to be released while others are planned. Our focus has been on the fundamental driving elements so that we can combine them, like semantic legos, to define more complex structures.
+
 
 ### Open source collaboration
 

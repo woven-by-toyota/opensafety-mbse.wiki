@@ -13,9 +13,9 @@ Center Turn Lanes are often marked with turn arrows to indicate where a turn out
 1. Inside division + Outside division + Road segment
 2. Flow separator + Road segment
 
-I1 is unique for any kind of Lane
+`I1` is unique for any kind of Lane
 
-I2 indicates that Flow Separators are numbered uniquely within each Road Segment
+`I2` indicates that Flow Separators are numbered uniquely within each Road Segment
 
 ### Attributes
 

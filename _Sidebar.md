@@ -20,7 +20,7 @@
 
 ## Featured Behaviors
 
-### Single Driving Lane Change
+### [Single Driving Lane Change](https://github.com/ToyotaResearchInstitute/opensafety-mbse/blob/main/vehicle-guidance-domain/ego-subsystem/behavior-models/lane-change-behavior/models/driving-lane-change-state-machine-diagram.pdf)
 
 ### Multi Lane Maneuver
 

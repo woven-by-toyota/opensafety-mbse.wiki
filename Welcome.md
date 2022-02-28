@@ -30,7 +30,11 @@ These models can serve as the basis for establishing objective standards for dri
 
 ### How everything is organized
 
-### The Vehicle Guidance Domain
+As you navigate using the sidebar to the right you will see these main categories:
+
+#### Featured behaviors
+
+#### Vehicle Guidance subsystems
 
 The entire model set is enclosed under what we call the [Vehicle Guidance Domain](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/The-Vehicle-Guidance-Domain). In our language (Executable UML) a 'domain' characterizes a consistent level of abstraction. Vehicle Guidance is concerned with real world things (both static and dynamic) in the driving environment that influence driving choices and behavior. Lane divisions on the road, for example, influence where a vehicle should (and should not) be driving. In general, the immediate driving environment constrains and influences the driver's options.
 

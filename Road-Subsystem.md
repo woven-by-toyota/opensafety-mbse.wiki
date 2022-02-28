@@ -35,6 +35,9 @@ Subsystem range: 1-49 (for numbering relationships on class diagram)
 + [[Barrier Type]]
 + [[Bidirectional Lane]]
 + [[Center Turn Lane]]
++ [[Conduit]]
++ [[Country]]
++ [[Dedicated Bike Lane]]
 + [[Road Segment]]
 
 ##### Relationship descriptions

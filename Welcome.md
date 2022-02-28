@@ -6,7 +6,7 @@ The models being developed and shared on this site are not machine learning mode
 
 Rather, they serve as a human readable safety reference that may be used to validate the machine learning and other design elements in any given driving platform.
 
-Our models are created by systematic human analysis of the driving environment with an eye toward establishing a detailed semantic model (vocabulary) for defining all of the components, and the real world logic and policies that define a roadway, intersection, parking lot and so forth. We then layer macro level driving behaviors on top of these environmental models to describe how safe and legal behaviors should progress relative to the environmental elements.
+Our models are created through systematic human analysis of the driving environment with an eye toward establishing a detailed semantic model (vocabulary) for defining all of the components, and the real world logic and policies that define a roadway, intersection, parking lot and so forth. We then layer macro level driving behaviors on top of these environmental models to describe how safe and legal behaviors should progress relative to the environmental elements.
 
 Since these models are not part of any specific autonomous software design we are able to share them with the autonomous and functional safety community. In fact, we look forward to collaborating with these communities to improve and extend these models and make them as widely useful as possible.
 

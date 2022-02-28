@@ -12,7 +12,7 @@ Since these models are not part of any specific autonomous software design we ar
 
 Before diving into the materials on our site, we recommend taking a look at our introductory [video](https://www.youtube.com/watch?v=NxzrRSCcTPA) and medium blog article().
 
-### How to use these models
+### Potential uses of these models
 
 ### The Vehicle Guidance Domain
 

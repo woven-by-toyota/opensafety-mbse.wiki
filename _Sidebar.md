@@ -22,7 +22,7 @@
 
 ### [Single Driving Lane Change](https://github.com/ToyotaResearchInstitute/opensafety-mbse/blob/main/vehicle-guidance-domain/ego-subsystem/behavior-models/lane-change-behavior/models/driving-lane-change-state-machine-diagram.pdf)
 
-### Multi Lane Maneuver
+### [Multi Lane Maneuver](https://github.com/ToyotaResearchInstitute/opensafety-mbse/blob/main/vehicle-guidance-domain/ego-subsystem/behavior-models/lane-change-behavior/models/multi-lane-maneuver-state-machine-diagram.pdf)
 
 ### Intersection Traversal
 

@@ -4,7 +4,7 @@ Here we are building reference models of the real world driving environment. The
 
 The models being developed and shared on this site are not machine learning models. Rather, they serve as a human readable safety check against such models. Here are a few distinguishing features of our models:
 
-### Platform independence
+#### Platform independence
 
 
  that are both [platform independent](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Platform-Independent-Models) and [executable](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Executable-Models). For more information please see the [Medium blog post]() announcing our project.

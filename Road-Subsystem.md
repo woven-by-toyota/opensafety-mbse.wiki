@@ -32,6 +32,7 @@ Subsystem range: 1-49 (for numbering relationships on class diagram)
 
 ##### Class descriptions
 
++ [[Barrier Type]]
 + [[Road Segment]]
 
 ##### Relationship descriptions

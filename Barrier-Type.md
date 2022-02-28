@@ -6,13 +6,13 @@ There are numerous possible styles of barrier from water filled barricades to sh
 
 ### Attributes
 
-*Name*
+#### Name
 
 A descriptive name such as “water filled barricade” or “cement curb”
 
 **Type:** Barrier Type Name based on the system Name type
 
-*Traversability*
+#### Traversability
 
 Is it possible (not necessarily legal) but physically possible to traverse this Barrier Type? This information is helpful in an emergency. When you as a human drive along, say in the innermost lane and bicycle sudden appears in front of you, you may consider the possibility of swerving into the grass. But you would not necessarily swerve into a cement column. For humans at least, in an emergency, the physical traversability of a barrier can be extremely relevant.
 

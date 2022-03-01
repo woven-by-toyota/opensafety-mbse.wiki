@@ -72,7 +72,9 @@ Each state model consists of a diagram and a table capturing the lifecycle of so
 
 #### [Multi Lane Maneuver State Table](https://github.com/ToyotaResearchInstitute/opensafety-mbse/blob/main/vehicle-guidance-domain/ego-subsystem/behavior-models/lane-change-behavior/models/multi-lane-maneuver-state-table.pdf)
 
+### Example Scenarios as Sequence Diagrams
 
+[Multi Lane Maneuver Scenarios](https://github.com/ToyotaResearchInstitute/opensafety-mbse/blob/main/vehicle-guidance-domain/ego-subsystem/behavior-models/lane-change-behavior/scenarios/multi-lane-maneuver-predictive-scenarios.pdf)
 
 ---
 

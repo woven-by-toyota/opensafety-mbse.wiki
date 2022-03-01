@@ -54,6 +54,22 @@ Subsystem range: 150-199 (for numbering relationships on class diagram)
 + [[R157]]
 + [[R158]]
 
+### Class Collaboration Diagram
+
+The [Ego Subsystem Class Collaboration Diagram](https://github.com/ToyotaResearchInstitute/opensafety-mbse/blob/main/vehicle-guidance-domain/ego-subsystem/behavior-models/lane-change-behavior/views/lane-change-class-collaboration-diagram.pdf) shows how the driving lane change and multi lane change maneuver state models are coordinated. We characterize this particular diagram as a view rather than a model proper since it is derived from the underlying models and not used for code generation.
+
+Nonetheless, we find it indispensable for both planning the interactions as well as making them easier to understand at a glance. From here  you can dive deeper into the referenced state models and class methods all of which is in the Ego Subsystem Workbook. Below we link the individual state models.
+
+### State Models
+
+#### [Driving Lane Change State Machine Diagram](https://github.com/ToyotaResearchInstitute/opensafety-mbse/blob/main/vehicle-guidance-domain/ego-subsystem/behavior-models/lane-change-behavior/models/driving-lane-change-state-machine-diagram.pdf)
+
+#### [Driving Lane Change State Table](https://github.com/ToyotaResearchInstitute/opensafety-mbse/blob/main/vehicle-guidance-domain/ego-subsystem/behavior-models/lane-change-behavior/models/driving-lane-change-state-table.pdf)
+
+#### [Multi Lane Maneuver State Machine Diagram](https://github.com/ToyotaResearchInstitute/opensafety-mbse/blob/main/vehicle-guidance-domain/ego-subsystem/behavior-models/lane-change-behavior/models/multi-lane-maneuver-state-machine-diagram.pdf)
+
+#### [Multi Lane Maneuver State Table](https://github.com/ToyotaResearchInstitute/opensafety-mbse/blob/main/vehicle-guidance-domain/ego-subsystem/behavior-models/lane-change-behavior/models/multi-lane-maneuver-state-table.pdf)
+
 
 
 ---

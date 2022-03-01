@@ -1,12 +1,10 @@
-// vi:syntax=asciidoc
-
 The beginning of a new Barrier Type is marked by a Hard Division Transition. This could be a transition from no Barrier Type to any kind of barrier or it could be a significant change in Barrier Type, say from a curb height median to a brick wall. 
 
-===== Identifiers
+### Identifiers
 
-. ID + Division + Road segment
+1. ID + Division + Road segment
 
-===== Attributes
+### Attributes
 
 (No non referential attributes)
 

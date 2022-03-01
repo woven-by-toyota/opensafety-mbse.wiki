@@ -48,6 +48,12 @@ Subsystem range: 1-49 (for numbering relationships on class diagram)
 + [[Hard Division Transition]]
 + [[Inside Shoulder]]
 + [[Island]]
++ [[Known Map Road]]
++ [[Lane Arrangement]]
++ [[Lane Division]]
++ [[Lane]]
++ [[Lateral Lane Boundary]]
++ [[Left Road Edge]]
 + [[Road Segment]]
 
 ##### Relationship descriptions

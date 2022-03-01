@@ -1,0 +1,11 @@
+// vi:syntax=asciidoc
+When an Ego Vehicle is in a Driving Lane (or transitioning between them) it is
+said to be ‘traveling’. Whether or not the Ego Vehicle is actually moving is
+immaterial. It could be stopped in traffic or waiting for a light to change,
+for example.
+
+===== Identifiers
+. Ego
+
+===== Attributes
+(No non referential attributes)

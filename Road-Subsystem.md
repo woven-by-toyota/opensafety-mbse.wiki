@@ -55,6 +55,7 @@ Subsystem range: 1-49 (for numbering relationships on class diagram)
 + [[Lateral Lane Boundary]]
 + [[Left Road Edge]]
 + [[Median]]
++ [[Non Driving Lane]]
 + [[One Way Road Segment]]
 + [[Paired Conduit]]
 + [[Parking Lane]]

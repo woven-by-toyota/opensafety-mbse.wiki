@@ -1,5 +1,3 @@
-_tri.guidance.road.td.1a / Leon Starr / Version 2.2.1 / 2021-7-23_
-
 Define: **road**. We're all experts in autonomous driving. Surely we all know what a road is, right?
 
 Or maybe, just maybe, we all use wildly or, worse yet, _subtly_ different definitions depending on what sort of problem we are focused on at the moment.
@@ -25,6 +23,8 @@ The following short videos describe the fundamental concepts behind the Road Sub
 1. [Modeling special usage lanes and subsystem recap](https://youtu.be/FHC8MfDdVmA)
 
 ### Class Model
+
+_tri.guidance.road.td.1a / Leon Starr / Version 2.2.1 / 2021-7-23_
 
 Subsystem range: 1-49 (for numbering relationships on class diagram)
 

@@ -1,3 +1,5 @@
+_tri.guidance.road.td.1a / Leon Starr / Version 2.2.1 / 2021-7-23_
+
 The Ego Subsystem models both the Ego Vehicle's general context (is it on the road or is it in a parking lot?) as well as the dynamic relationships necessary to characterize a specific maneuver.
 
 #### General context

@@ -29,6 +29,7 @@ Subsystem range: 150-199 (for numbering relationships on class diagram)
 ##### Class descriptions
 
 + [[Active Driving Lane]]
++ [[Driving Lane Change]]
 
 ##### Relationship descriptions
 

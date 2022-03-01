@@ -79,5 +79,11 @@ Subsystem range: 1-49 (for numbering relationships on class diagram)
 ##### Relationship descriptions
 
 + [[R1]]
++ [[R2]]
++ [[R3]]
++ [[R4]]
++ [[R5]]
++ [[R6]]
+
 
 ---

@@ -108,8 +108,18 @@ Subsystem range: 1-49 (for numbering relationships on class diagram)
 + [[R28]]
 + [[R29]]
 + [[R30]]
-
-
-
++ [[R31]]
++ [[R32]]
++ [[R33]]
++ [[OR34]]
++ [[R35]]
++ [[R36]]
++ [[OR37]]
++ [[R38]]
++ [[R39]]
++ [[R40]]
++ [[R41]]
++ [[OR42]]
++ [[R43]]
 
 ---

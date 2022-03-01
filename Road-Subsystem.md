@@ -43,6 +43,11 @@ Subsystem range: 1-49 (for numbering relationships on class diagram)
 + [[Driving Lane Order]]
 + [[End of Lane]]
 + [[Exclusion Lane]]
++ [[Flow Separator]]
++ [[Forward Paired Conduit]]
++ [[Hard Division Transition]]
++ [[Inside Shoulder]]
++ [[Island]]
 + [[Road Segment]]
 
 ##### Relationship descriptions

@@ -1,12 +1,10 @@
-// vi:syntax=asciidoc
-
 Traffic flows in two directions with each flow in its own Paired Conduit.
 
-===== Identifiers
+### Identifiers
 
-. ID
+1. ID
 
-===== Attributes
+### Attributes
 
 (No non referential attributes)
 

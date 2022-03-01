@@ -1,20 +1,18 @@
-// vi:syntax=asciidoc
-
 There are no indicated Lane Boundaries on a Shared Road and traffic may pass in either direction. This is generally the case with a Road that is too narrow to accommodate two distinct lanes of traffic where two way traffic is permitted.
 
 Here’s an example in the country:
 
-image::Shared_Single_Road_Lane_10.jpg[]
+[[images/road-subsystem/shared-single-road-lane-10.jpg]]
 
 And here’s a city example:
 
-image::Shared_Single_Road_Lane_20.jpg[]
+[[images/road-subsystem/shared-single-road-lane-20.jpg]]
 
-===== Identifiers
+### Identifiers
 
-. Inside division + Outside division + Road segment
+1. Inside division + Outside division + Road segment
 
-===== Attributes
+### Attributes
 
 (No non-referential attributes)
 

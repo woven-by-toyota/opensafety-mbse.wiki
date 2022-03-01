@@ -74,6 +74,8 @@ Each state model consists of a diagram and a table capturing the lifecycle of so
 
 ### Example Scenarios as Sequence Diagrams
 
+Here we populate the Road Subsystem with a sample road/lane structure and place the Ego Vehicle within the environment. The scenario is initiated with an event that triggers a multi lane change maneuver. As time proceeds from top to bottom of each diagram, we see each state that is entered synchronized among the participating state machines.
+
 [Multi Lane Maneuver Scenarios](https://github.com/ToyotaResearchInstitute/opensafety-mbse/blob/main/vehicle-guidance-domain/ego-subsystem/behavior-models/lane-change-behavior/scenarios/multi-lane-maneuver-predictive-scenarios.pdf)
 
 ---

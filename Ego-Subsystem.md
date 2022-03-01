@@ -33,6 +33,7 @@ Subsystem range: 150-199 (for numbering relationships on class diagram)
 + [[Ego Vehicle]]
 + [[Lane Change Behavior Specification]]
 + [[Multi Lane Maneuver]]
++ [[Non Traveling Ego Vehicle]]
 
 
 ##### Relationship descriptions

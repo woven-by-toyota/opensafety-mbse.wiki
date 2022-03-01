@@ -1,5 +1,3 @@
-// vi:syntax=asciidoc
-
 This is a behavior where the Ego Vehicle moves out of its Active (current)
 Driving Lane into an adjacent target Driving Lane. Ideally, the Ego Vehicle
 waits for space to open so that it can enter the target lane, indicates via
@@ -16,23 +14,23 @@ Lane Change.
 Like all behaviors it terminates at some point successfully or unsuccessfully.
 An unsuccessful termination will be due to an undesired event or a timeout.
 
-===== Identifiers
+### Identifiers
 
-. Ego
-. Target lane inside division + Target lane outside division + Road segment
+1. Ego
+2. Target lane inside division + Target lane outside division + Road segment
 
-===== Attributes
+### Attributes
 
-*Target lane open*
+#### Target lane open
 
 Whether or not there is space available in the target lane to permit entry.
 This does not take into account whether or not it is currently legal to
 traverse into the target lane. So, while the target lane may be clear of ado
 vehicles, it may yet be illegal or physically impossible to cross over.
 
-Type: Boolean
+**Type:** Boolean
 
-*Traverse ok*
+#### Traverse ok
 
 The target lane is clear of traffic and any dangerous obstacles, static or
 moving. This property applies to the target lane interior and not necessarily
@@ -41,25 +39,25 @@ the interstitial Lane Division which may physically or legally forbid crossing.
 (The external process that sets this value may consider the lane division, but
 we should not depend on that)
 
-Type: Boolean
+**Type:** Boolean
 
-*Premature crossing*
+#### Premature crossing
 
 The target lane was entered before adequate time had passed. We set this value
 true to record the suboptimal condition while carrying on with the maneuver.
 
-Type: Boolean
+**Type:** Boolean
 
-*Lingering crossing*
+#### Lingering crossing
 
 The time taken to cross over the interstitial Lane Division was exceeded during
 traversal into the target lane.
 
-Type: Boolean
+**Type:** Boolean
 
-*Max lane change time exceeded*
+#### Max lane change time exceeded
 
 The overall time allotted for the Driving Lane Change maneuver was exceeded.
 
-Type: Boolean
+**Type:** Boolean
 

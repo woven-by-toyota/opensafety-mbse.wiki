@@ -65,6 +65,16 @@ Subsystem range: 1-49 (for numbering relationships on class diagram)
 + [[Road Edge]]
 + [[Road Map Specification]]
 + [[Road Segment]]
++ [[Shared Road Segment]]
++ [[Shared Single Road Lane]]
++ [[Shoulder Lane]]
++ [[Soft Division Transition]]
++ [[Start Of Lane]]
++ [[Traffic Territory]]
++ [[Two Way Road Segment]]
++ [[Unidirectional Lane]]
++ [[Unpaired Conduit]]
++ [[Unrestricted Driving Lane]]
 
 ##### Relationship descriptions
 

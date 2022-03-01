@@ -17,6 +17,10 @@ Since the Ego Vehicle is typically in motion, it is continually developing relat
 In this early release of our driving environment models, the Multi Lane Change Maneuver is the only available behavior. But stay tuned, since signalized intersection traversal is coming up next!
 
 
+### Subsystem Workbook
+
+Both the class and state models are condensed in the [Ego Subsystem Workbook](https://github.com/ToyotaResearchInstitute/opensafety-mbse/blob/main/vehicle-guidance-domain/ego-subsystem/egoVehicle-subsystem-workbook.pdf).
+
 
 ### Class Model
 

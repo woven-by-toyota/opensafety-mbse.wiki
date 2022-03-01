@@ -31,6 +31,8 @@ Subsystem range: 150-199 (for numbering relationships on class diagram)
 + [[Active Driving Lane]]
 + [[Driving Lane Change]]
 + [[Ego Vehicle]]
++ [[Lane Change Behavior Specification]]
+
 
 ##### Relationship descriptions
 

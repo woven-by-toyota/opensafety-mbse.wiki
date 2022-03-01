@@ -1,14 +1,12 @@
-// vi:syntax=asciidoc
-
 Traffic flows in only one direction via one or more Lanes in a One Way Road Segment.
 
-image::One_Way_Road_Segment.png[]
+[[images/road-subsystem/one-way-road-segment-10.png]]
 
-===== Identifiers
+### Identifiers
 
-. ID
+1. ID
 
-===== Attributes
+### Attributes
 
 (No non referential attributes)
 

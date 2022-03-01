@@ -10,7 +10,7 @@ Our models are created through systematic human analysis of the driving environm
 
 Since these models are not part of any specific autonomous software design we are able to share them with the autonomous and functional safety community. In fact, we look forward to collaborating with these communities to improve and extend these models and make them as widely useful as possible.
 
-Before diving into the materials on our site, we recommend taking a look at our introductory [video](https://www.youtube.com/watch?v=NxzrRSCcTPA) and medium blog article().
+Before diving into the materials on our site, we recommend taking a look at our introductory [video](https://www.youtube.com/watch?v=NxzrRSCcTPA) and [medium blog article](https://medium.com/toyotaresearch/introducing-open-source-reference-models-of-the-driving-environment-9120f20e0cb5).
 
 ### Potential uses of these models
 

@@ -1,0 +1,12 @@
+// vi:syntax=asciidoc
+
+* *Traffic Territory* defines orientation of traffic in _one_ *Country*
+* *Country* regulates traffic orientation by _one or many_ * Traffic Territory*
+
+Usually when we think about the direction of traffic flow (right vs. left handed) we imagine a particular Country. “We drive on the left in the UK”, “We drive on the right in the USA”. But this is actually not correct. The US controlled Virgin Islands, for example, are considered part of the USA, but the island traffic drives on the left. The UK includes Gibraltar where traffic is right handed due to proximity with Spain. Many Countries are covered by a single Traffic Region, and there must be at least one to define the direction of traffic.
+
+A Traffic Region is defined entirely within the geographic boundaries of its Country. So, even if traffic rules are the same across multiple Countries, each will define its own Traffic Region.
+
+===== Formalization
+Traffic Region.Country -> Country.Name
+

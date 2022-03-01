@@ -1,0 +1,9 @@
+// vi:syntax=asciidoc
+
+* *Flow Separator* _is a_ *Center Turn Lane* _or_ *Median*
+
+These are only two known uses of the space between opposing Paired Conduits in a Two Way Road Segment. It’s always possible that some other usage exists outside the USA and if one is found, we may need to revise this relationship.
+
+===== Formalization
+<subclass>.(ID, Road segment) -> Flow Separator. (ID, Road segment)
+

@@ -1,0 +1,11 @@
+// vi:syntax=asciidoc
+
+* *Driving Lane Order* outermost, innermost
+
+Driving Lanes are numbered in ascending order starting with 1 for the innermost Driving Lane in a Conduit. Only Driving Lanes are numbered in this fashion, so Bike Lanes, Shoulders, etc. are excluded.
+
+We number them uniquely (1, 2, 3…) within each Lane Configuration Segment.
+
+===== Formalization
+Driving Lane Order.Number _in_ (LCS, Conduit, Road segment)
+

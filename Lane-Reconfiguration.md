@@ -4,7 +4,7 @@ As the Ego Vehicle drives along, it must observe and react to Lane changes up ah
 
 ### Class Model
 
-_tri.guidance.ego.td.4 / Leon Starr / Version 1.8.3_
+_tri.guidance.ego.td.4 / Leon Starr / Version 1.8.5_
 
 Subsystem range: 200-249
 

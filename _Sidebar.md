@@ -12,7 +12,7 @@
 
 ### [[Ego Subsystem]]
 
-### Intersection Subsystem
+### [[Intersection Subsystem]]
 
 ### Crosswalk Subsystem
 

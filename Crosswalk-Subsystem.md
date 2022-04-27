@@ -8,7 +8,7 @@ _tri.guidance.crosswalk.td.2 / Leon Starr / Version 0.9.4_
 
 Subsystem range: 75-99
 
-#### [Class Diagram](https://github.com/ToyotaResearchInstitute/mbse/blob/master/VehicleGuidanceDomain/model/subsystems/Crosswalk/class_model/diagram/crosswalk-cd.pdf)
+#### [Class Diagram](https://github.com/ToyotaResearchInstitute/opensafety-mbse/blob/main/vehicle-guidance-domain/crosswalk-subsystem/class-model/crosswalk-cd.pdf)
 
 ##### Class descriptions
 + [[Approached Walk Signal]]

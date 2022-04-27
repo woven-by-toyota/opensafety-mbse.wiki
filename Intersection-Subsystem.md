@@ -10,7 +10,7 @@ _tri.guidance.intersection.td.5 / Leon Starr / Version 1.8.5_
 
 Subsystem range: 50-99
 
-#### [Class Diagram](https://github.com/ToyotaResearchInstitute/mbse/blob/master/VehicleGuidanceDomain/model/subsystems/Intersection/class_model/diagram/intersection-cd.pdf)
+#### [Class Diagram](https://github.com/ToyotaResearchInstitute/opensafety-mbse/blob/main/vehicle-guidance-domain/intersection-subsystem/class-model/intersection-cd.pdf)
 
 ##### Class descriptions
 + [[Angular Intersection]]

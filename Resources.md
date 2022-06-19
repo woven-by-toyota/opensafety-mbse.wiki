@@ -27,6 +27,6 @@ If you want a deep dive into our modeling methodology (Shlaer-Mellor Executable 
 
 ### Tooling
 
-We draw our models using an open source tool called Flatland. This tool was itself designed using xUML!
+We draw our models using an open source tool called [Flatland](https://github.com/modelint/flatland-model-diagram-editor/wiki). This tool was itself designed using xUML!
 It is hand coded from the xUML models in Python and available on PyPI and GitHub.
 Be forewarned, though, it won't be ready for public usage until late 2022. But feel free to browse the models and code.

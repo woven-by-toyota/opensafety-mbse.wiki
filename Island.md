@@ -11,7 +11,7 @@ An elevated region or physical obstacle, obstacle group or barrier within an Exc
 
 #### ID
 
-Islands are numbered as they are discovered.
+Islands are numbered as they are discovered. Values are `ISLAND1`, `ISLAND2`, ...
 
 **Type:** Island ID, based on the Nominal type
 

@@ -11,7 +11,7 @@ to specify multiple sets of such parameters so that we can test.
 *Name*
 
 A name that reflects the purpose of a given parameter set such as
-`Conservative`, `Polite Canadian`, `Urban aggressive`, `Passive Aggressive Swedish`, `Press Demo`,
+"Conservative", "Polite Canadian", "Urban aggressive", "Passive Aggressive Swedish", "Press Demo",
 etc.
 
-**Type:** Personality Name, based on system Name type
+**Type:** Personality Name, based on Name

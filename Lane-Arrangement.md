@@ -10,7 +10,7 @@ And each Lane Arrangement can be identified by either its inner or outer Lane Di
 2. Outside division + LCS + Road segment
 3. Inside division + LCS + Conduit + Road segment
 
-Identifier `3` is a super identifier for the purpose of ensuring that [[R29]] puts a Driving Lane in an Lane Arrangement that share the same Conduit.
+Identifier `3` is a [super identifier](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Super-Identifier) for the purpose of ensuring that [[R29]] puts a Driving Lane in a Lane Arrangement sharing the same Conduit.
 
 ### Attributes
 

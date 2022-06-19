@@ -19,7 +19,7 @@
 
 [Analysis and Modeling of Software Systems with Shlaer-Mellor (xUML)](https://www.youtube.com/watch?v=_Cwv7xZSww0) xtUML Modeling Days / Leon Starr / October 2021 Keynote
 
-#### [Models to Code Book](https://modelstocode.com) /  Apress 2017 / Leon Starr, Andrew Mangogna, Stephen Mellor 
+[Models to Code Book](https://modelstocode.com) /  Apress 2017 / Leon Starr, Andrew Mangogna, Stephen Mellor 
 
 If you want a deep dive into our modeling methodology (Shlaer-Mellor Executable UML) please visit this page on the Shlaer-Mellor xUML wiki:
 

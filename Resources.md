@@ -1,8 +1,8 @@
 ### Conference Videos
 
-[Autonomous Vehicles: Models behind the Wheel](https://www.youtube.com/watch?v=fac8vV5Lu3w) xtUML Modeling Days / November 5, 2020
+[Autonomous Vehicles: Models behind the Wheel](https://www.youtube.com/watch?v=fac8vV5Lu3w) xtUML Modeling Days / Leon Starr / ovember 5, 2020
 
-[Reference Models of the Driving Environment and Open Source Safety](https://www.youtube.com/watch?v=NxzrRSCcTPA), OSS.5 USA / July 12, 2021
+[Reference Models of the Driving Environment and Open Source Safety](https://www.youtube.com/watch?v=NxzrRSCcTPA), OSS.5 USA / Leon Starr / July 12, 2021
 
 
 ---
@@ -17,7 +17,7 @@
 
 ### Executable UML (xUML)
 
-[Analysis and Modeling of Software Systems with Shlaer-Mellor (xUML)](https://www.youtube.com/watch?v=_Cwv7xZSww0) xtUML Modeling Days / October 2021 Keynote
+[Analysis and Modeling of Software Systems with Shlaer-Mellor (xUML)](https://www.youtube.com/watch?v=_Cwv7xZSww0) xtUML Modeling Days / Leon Starr / October 2021 Keynote
 
 
 If you want a deep dive into our modeling methodology (Shlaer-Mellor Executable UML) please visit this page on the Shlaer-Mellor xUML wiki:

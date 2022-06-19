@@ -7,7 +7,7 @@
 
 ---
 
-### Writing
+### Articles
 
 [Introducing Open Source Reference Models of the Driving Environment](https://medium.com/toyotaresearch/introducing-open-source-reference-models-of-the-driving-environment-9120f20e0cb5) Medium / Leon Starr / March 1, 2022
 

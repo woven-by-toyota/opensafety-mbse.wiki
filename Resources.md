@@ -1,4 +1,4 @@
-### Leon Starr's AV Conference Videos
+### Conference Videos
 
 [Autonomous Vehicles: Models behind the Wheel](https://www.youtube.com/watch?v=fac8vV5Lu3w) xtUML Modeling Days / November 5, 2020
 

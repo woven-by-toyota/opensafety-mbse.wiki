@@ -1,6 +1,6 @@
-## Featured Videos
 
-### [Reference Models of the Driving Environment](https://youtu.be/NxzrRSCcTPA)
+## [[Resources]]
+
 
 ---
 
@@ -54,7 +54,4 @@
 ### [[Action Language Concepts]]
 
 
----
-
-## [[Resources]]
 

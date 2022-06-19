@@ -24,3 +24,9 @@
 If you want a deep dive into our modeling methodology (Shlaer-Mellor Executable UML) there are plenty more resources on this page on the Shlaer-Mellor xUML wiki:
 
 [Shlaer-Mellor Metamodel Wiki: Resources](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources)
+
+### Tooling
+
+We draw our models using an open source tool called Flatland. This tool was itself designed using xUML!
+It is hand coded from the xUML models in Python and available on PyPI and GitHub.
+Be forewarned, though, it won't be ready for public usage until late 2022. But feel free to browse the models and code.

@@ -21,6 +21,6 @@
 
 [Models to Code Book](https://modelstocode.com) /  Apress 2017 / Leon Starr, Andrew Mangogna, Stephen Mellor 
 
-If you want a deep dive into our modeling methodology (Shlaer-Mellor Executable UML) please visit this page on the Shlaer-Mellor xUML wiki:
+If you want a deep dive into our modeling methodology (Shlaer-Mellor Executable UML) there are plenty more resources on this page on the Shlaer-Mellor xUML wiki:
 
 [xUML Resources](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources)

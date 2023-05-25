@@ -1,4 +1,4 @@
-Welcome to Toyota Research Institute's Open Source Safety MBSE project!
+Welcome to Woven by Toyota's (formerly Toyota Research Institute's) Open Source Safety MBSE project!
 
 Here we are building reference models of the real world driving environment. These models cover roads, lanes, crosswalks, intersections, traffic, weather—essentially all of the large scale elements encountered by an autonomous vehicle as it drives along.
 

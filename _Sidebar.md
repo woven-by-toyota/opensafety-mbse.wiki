@@ -6,7 +6,7 @@
 
 ## The Vehicle Guidance Domain
 
-### [About this domain](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Vehicle-Guidance-Domain)
+### [About this domain](https://github.com/woven-planet/opensafety-mbse/wiki/Vehicle-Guidance-Domain)
 
 ### [[Road Subsystem]]
 

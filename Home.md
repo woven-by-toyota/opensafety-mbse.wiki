@@ -36,7 +36,7 @@ As you navigate using the sidebar to the right you will see these main categorie
 
 The entire model set is encompassed by what we call the Vehicle Guidance Domain. The term 'domain' does not refer to an operational domain. In our modeling language the term 'domain' characterizes a distinct subject matter. Our subject matter, Vehicle Guidance, is concerned with real world things and policies (both static and dynamic) in the driving environment that influence driving choices and behavior. Lane divisions on the road, for example, influence where a vehicle should (and should not) be driving. In general, the immediate driving environment constrains and influences the driver's options.
 
-The Vehicle Guidance Domain is broken down into a set of [interconnected subsystems](https://github.com/ToyotaResearchInstitute/opensafety-mbse/wiki/Content-Overview). Some of these subsystems have been modeled and included in this release, some are modeled and soon to be released while others are planned. Our focus has been on the fundamental driving elements so that we can combine them, like semantic legos, to define more complex structures.
+The Vehicle Guidance Domain is broken down into a set of interconnected subsystems (see right panel). Some of these subsystems have been modeled and included in this release, some are modeled and soon to be released while others are planned. Our focus has been on the fundamental driving elements so that we can combine them, like semantic legos, to define more complex structures.
 
 #### Featured Behaviors
 
